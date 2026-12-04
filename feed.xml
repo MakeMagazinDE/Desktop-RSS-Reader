@@ -10,15 +10,23 @@
       <link>https://www.heise.de/make/plus/</link>
     </image>
     <generator>https://github.com/MakeMagazinDE/Desktop-RSS-Reader</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 10:07:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:20:46 +0000</lastBuildDate>
     <atom:link href="https://MakeMagazinDE.github.io/Desktop-RSS-Reader/feed.xml" rel="self" type="application/rss+xml"/>
     <language>de</language>
+    <item>
+      <title>ESP32 als Transceiver für zahlreiche Funktechniken einsetzen</title>
+      <description><![CDATA[Der in fast allen ESP32 eingebaute 2,4-GHz-Sender und -Empfänger kann für zahlreiche Funktechniken eingesetzt werden – bis hin zum DECT-Monitor für zu Hause.]]></description>
+      <link>https://www.heise.de/ratgeber/ESP32-als-Transceiver-fuer-zahlreiche-Funktechniken-einsetzen-11536314.html</link>
+      <guid isPermaLink="false">b6d7be1908e318f18c41483b4b518de872f574a6bb34ed5a5e68ae69d1983df6</guid>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
+      <dc:creator></dc:creator>
+    </item>
     <item>
       <title>3D-Browser-Tools für Bastler: 3D-Modelle einfach zusammenklicken</title>
       <description><![CDATA[Wir stellen Browser-Tools vor, mit denen man sich individuelle 3D-Modelle zusammenstellen kann – und das ganz ohne CAD-Kenntnisse.]]></description>
       <link>https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html</link>
       <guid isPermaLink="false">acfd9642b59e00f3fea0daf0ad0729ce80615410eba9c8bc9505952e07fa9d4c</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -26,7 +34,7 @@
       <description><![CDATA[Steuert man Fritz-Thermostate nicht per Fritzbox, sondern über Home Assistant, kann man die Geräte erheblich smarter machen.]]></description>
       <link>https://www.heise.de/ratgeber/Fritz-Thermostate-mit-Home-Assistant-smarter-machen-11509308.html</link>
       <guid isPermaLink="false">9f5d6d32541d72d96fc8e3ca543938950feed6e438490285332e0b4e3cffda78</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -34,7 +42,7 @@
       <description><![CDATA[Das "Gemma Translator"-Projekt übersetzt ohne Internetverbindung und kommt ohne Cloud aus. Nebenbei zeigt es, wie gut KI heute schon auf Edge-Geräten läuft.]]></description>
       <link>https://www.heise.de/ratgeber/Offline-KI-Uebersetzer-11537922.html</link>
       <guid isPermaLink="false">8f8e4772a15e35c18481072faa7b139f0715317ec6806e23673ef5a00910ad11</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -42,7 +50,7 @@
       <description><![CDATA[Diese Steuerung erkennt automatisch, ob Säge, Hobel oder Schleifer laufen und öffnet mit Druckluft den passenden Absaug-Sperrschieber.]]></description>
       <link>https://www.heise.de/ratgeber/DIY-Projekt-Automatischer-Absaug-Sperrschieber-11477808.html</link>
       <guid isPermaLink="false">c773d79d6b616b053a389cbbae5d9d0b2b4d14cc1a337d9752dafbef2c57b22e</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -50,7 +58,7 @@
       <description><![CDATA[Für wiederkehrende Bearbeitungen in unserem Projektraum wurden eine Proxxon Tischfräse BFB 2000 und Drehmaschine PD 250/E auf CNC-Antrieb umgestellt.]]></description>
       <link>https://www.heise.de/ratgeber/Maschinen-fuer-die-Werkstatt-auf-CNC-umruesten-11496528.html</link>
       <guid isPermaLink="false">3a3b5ea6f61b2582b76ff39d9f69d5b7ad727456be763e73418cfb281cd086fd</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -58,7 +66,7 @@
       <description><![CDATA[Der Etikettendrucker empfängt Druckaufträge über ein Webformular am Handy. Ein E-Paper-Display mit wechselndem QR-Code stellt personalisierte Aufträge sicher.]]></description>
       <link>https://www.heise.de/ratgeber/Etikettendrucker-in-ein-Netzwerk-einbinden-und-mit-QR-Codes-steuern-11490944.html</link>
       <guid isPermaLink="false">7ede2b23100ee54634f30c174ec1d9df6f230c6ca5430fbb181bb4781ac44c78</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -66,7 +74,7 @@
       <description><![CDATA[Das 7-Euro-Platinchen Raspberry Pi Pico W wird mit wenigen Klicks zum WLAN-Adapter, der schwierige Geräte per USB-Standardtreiber ans Netz bringt.]]></description>
       <link>https://www.heise.de/ratgeber/Raspberry-Pi-Pico-W-Mit-eigener-Firmware-zum-treiberlosen-WLAN-Stick-11512691.html</link>
       <guid isPermaLink="false">f297fc9208ffeb21da3891312ccfd6cef8dae39fc120422408d827a1d0c4edc1</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -74,7 +82,7 @@
       <description><![CDATA[Was unterscheidet Maker von Magiern? Maker verraten ihre Tricks! Unsere Autoren haben hier eine Sammlung kleiner Tipps und Mini-Projekten zusammengestellt.]]></description>
       <link>https://www.heise.de/ratgeber/Tipps-fuer-die-Maker-Werkstatt-Clever-organisieren-bohren-und-aufbewahren-11491080.html</link>
       <guid isPermaLink="false">57cabe8ea3e03d4721ddc3b6b303e20c950897dcc9291e76955ca7e961264ac5</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -82,7 +90,7 @@
       <description><![CDATA[Garage, Keller, Zimmerecke: Die Plätze fürs Making sind so verschieden wie unsere Projekte. Hier eine Sammlung kleiner Werkstatttipps unserer Autoren und Leser.]]></description>
       <link>https://www.heise.de/ratgeber/Einrichtungstipps-Clevere-Gestaltungsmoeglichkeiten-fuer-Ihre-Werkstatt-11492886.html</link>
       <guid isPermaLink="false">2796185c28a59212799adc41012163924fce9859af1db8581660f621363ed6b2</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -90,7 +98,7 @@
       <description><![CDATA[In dieser Werkstatt entstehen die Musikroboter von Ponytrap. Ihre Größe und der Schalldruck beim Proben stellen besondere Anforderungen an den Raum.]]></description>
       <link>https://www.heise.de/ratgeber/Wie-die-Musikroboter-von-Ponytrap-entstehen-11490567.html</link>
       <guid isPermaLink="false">92646665dee93fd3b5d619582923f3a84ba76850041fc5ce3f05a885dae39c79</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -98,7 +106,7 @@
       <description><![CDATA[Offene Lasercutter und -gravierer werden immer erschwinglicher, doch sie bergen Risiken für Augen und Atemwege. Ein Gehäuse schafft Abhilfe.]]></description>
       <link>https://www.heise.de/ratgeber/Lasercutter-Gehaeuse-im-Eigenbau-11485603.html</link>
       <guid isPermaLink="false">aac6970d58a8925cdfda3c770759af86c4289788cf9ed0e739c41e6b80a3b8ad</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -106,15 +114,7 @@
       <description><![CDATA[Herkömmliche Funksteckdosen schalten Lichterketten nur ein oder aus. Mit einem Shelly-Dimmer im Außengehäuse regeln Sie die Helligkeit stufenlos.]]></description>
       <link>https://www.heise.de/ratgeber/Outdoor-Dimmer-im-Eigenbau-Smarte-Lichtsteuerung-fuer-Garten-und-Fassade-11483943.html</link>
       <guid isPermaLink="false">fe0b6bff3cfcdadaf089ab0de04394dba97d2c3a84587d6b8c806978d8c2f35c</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
-      <dc:creator></dc:creator>
-    </item>
-    <item>
-      <title>Smart Home Bastelprojekt: Briefkastenmelder mit Zigbee und ESP32 bauen</title>
-      <description><![CDATA[Ein ESP32-C5 überwacht mit zwei Sensoren, was im Briefkasten passiert, und funkt die Informationen per Zigbee an Home Assistant.]]></description>
-      <link>https://www.heise.de/ratgeber/Smart-Home-Bastelprojekt-Briefkastenmelder-mit-Zigbee-und-ESP32-bauen-11513083.html</link>
-      <guid isPermaLink="false">3ca31d212a9a7b2d9d5477dc16897947ea290c2549118df5cd2de53c1948394a</guid>
-      <pubDate>Fri, 04 Dec 2026 10:07:09 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:20:46 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
   </channel>
