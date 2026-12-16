@@ -10,7 +10,7 @@
       <link>https://www.heise.de/make/plus/</link>
     </image>
     <generator>https://github.com/MakeMagazinDE/Desktop-RSS-Reader</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 07:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:43:08 +0000</lastBuildDate>
     <atom:link href="https://MakeMagazinDE.github.io/Desktop-RSS-Reader/feed.xml" rel="self" type="application/rss+xml"/>
     <language>de</language>
     <item>
@@ -18,7 +18,7 @@
       <description><![CDATA[Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht.]]></description>
       <link>https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html</link>
       <guid isPermaLink="false">4435f5aca58155059d29edd230d059c7c67847339f13ba736b0c544394bad68a</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -26,7 +26,7 @@
       <description><![CDATA[Wallbox-Tester simuliert E-Auto: Stufenschalter prüft Ladezustände, Oszilloskop zeigt freigegebenen Ladestrom.]]></description>
       <link>https://www.heise.de/ratgeber/Wallbox-Funktionstester-selber-bauen-11513423.html</link>
       <guid isPermaLink="false">ae2f38875dbff457cc0e854c306f2ff540c509382f18376c3d4048bab4616e86</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -34,7 +34,7 @@
       <description><![CDATA[Das Bindeglied zwischen Stromnetz und E-Auto ist die Wallbox. Was genau in einer Wallbox steckt, haben wir anhand eines defekten go-eChargers herausgefunden.]]></description>
       <link>https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html</link>
       <guid isPermaLink="false">a2985264c2d738052364eeddf17826389b9c510bef56cb414f5fbaa37b26b977</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -42,7 +42,7 @@
       <description><![CDATA[Der EufyMake E1 bringt bislang eher gewerblich genutzte Technik auf den Schreibtisch. Im Test zeigt er hervorragende Druckqualität, aber komplizierte Software.]]></description>
       <link>https://www.heise.de/ratgeber/UV-Druck-fuer-zu-Hause-EufyMake-E1-im-Test-11534299.html</link>
       <guid isPermaLink="false">baa3db2d699cd923cf8a786026071a80c214e0703ef654c98922127e55eaa701</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -50,7 +50,7 @@
       <description><![CDATA[Der in fast allen ESP32 eingebaute 2,4-GHz-Sender und -Empfänger kann für zahlreiche Funktechniken eingesetzt werden – bis hin zum DECT-Monitor für zu Hause.]]></description>
       <link>https://www.heise.de/ratgeber/ESP32-als-Transceiver-fuer-zahlreiche-Funktechniken-einsetzen-11536314.html</link>
       <guid isPermaLink="false">b6d7be1908e318f18c41483b4b518de872f574a6bb34ed5a5e68ae69d1983df6</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -58,7 +58,7 @@
       <description><![CDATA[Wir stellen Browser-Tools vor, mit denen man sich individuelle 3D-Modelle zusammenstellen kann – und das ganz ohne CAD-Kenntnisse.]]></description>
       <link>https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html</link>
       <guid isPermaLink="false">acfd9642b59e00f3fea0daf0ad0729ce80615410eba9c8bc9505952e07fa9d4c</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -66,7 +66,7 @@
       <description><![CDATA[Steuert man Fritz-Thermostate nicht per Fritzbox, sondern über Home Assistant, kann man die Geräte erheblich smarter machen.]]></description>
       <link>https://www.heise.de/ratgeber/Fritz-Thermostate-mit-Home-Assistant-smarter-machen-11509308.html</link>
       <guid isPermaLink="false">9f5d6d32541d72d96fc8e3ca543938950feed6e438490285332e0b4e3cffda78</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -74,7 +74,7 @@
       <description><![CDATA[Das "Gemma Translator"-Projekt übersetzt ohne Internetverbindung und kommt ohne Cloud aus. Nebenbei zeigt es, wie gut KI heute schon auf Edge-Geräten läuft.]]></description>
       <link>https://www.heise.de/ratgeber/Offline-KI-Uebersetzer-11537922.html</link>
       <guid isPermaLink="false">8f8e4772a15e35c18481072faa7b139f0715317ec6806e23673ef5a00910ad11</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -82,7 +82,7 @@
       <description><![CDATA[Diese Steuerung erkennt automatisch, ob Säge, Hobel oder Schleifer laufen und öffnet mit Druckluft den passenden Absaug-Sperrschieber.]]></description>
       <link>https://www.heise.de/ratgeber/DIY-Projekt-Automatischer-Absaug-Sperrschieber-11477808.html</link>
       <guid isPermaLink="false">c773d79d6b616b053a389cbbae5d9d0b2b4d14cc1a337d9752dafbef2c57b22e</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -90,7 +90,7 @@
       <description><![CDATA[Für wiederkehrende Bearbeitungen in unserem Projektraum wurden eine Proxxon Tischfräse BFB 2000 und Drehmaschine PD 250/E auf CNC-Antrieb umgestellt.]]></description>
       <link>https://www.heise.de/ratgeber/Maschinen-fuer-die-Werkstatt-auf-CNC-umruesten-11496528.html</link>
       <guid isPermaLink="false">3a3b5ea6f61b2582b76ff39d9f69d5b7ad727456be763e73418cfb281cd086fd</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -98,7 +98,7 @@
       <description><![CDATA[Der Etikettendrucker empfängt Druckaufträge über ein Webformular am Handy. Ein E-Paper-Display mit wechselndem QR-Code stellt personalisierte Aufträge sicher.]]></description>
       <link>https://www.heise.de/ratgeber/Etikettendrucker-in-ein-Netzwerk-einbinden-und-mit-QR-Codes-steuern-11490944.html</link>
       <guid isPermaLink="false">7ede2b23100ee54634f30c174ec1d9df6f230c6ca5430fbb181bb4781ac44c78</guid>
-      <pubDate>Wed, 16 Dec 2026 07:55:40 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:43:08 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
   </channel>
