@@ -10,15 +10,23 @@
       <link>https://www.heise.de/make/plus/</link>
     </image>
     <generator>https://github.com/MakeMagazinDE/Desktop-RSS-Reader</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 07:41:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:35:00 +0000</lastBuildDate>
     <atom:link href="https://MakeMagazinDE.github.io/Desktop-RSS-Reader/feed.xml" rel="self" type="application/rss+xml"/>
     <language>de</language>
+    <item>
+      <title>Schall und Rauch: Mit welchen Geräten man besondere Filmeffekte erzielt</title>
+      <description><![CDATA[Mit Rauch-, Licht- und Soundeffekten erwachen Requisiten und Kostüme erst richtig zum Leben. Für manche Effekte muss man dabei ein wenig um die Ecke denken.]]></description>
+      <link>https://www.heise.de/ratgeber/Schall-und-Rauch-Mit-welchen-Geraeten-man-besondere-Filmeffekte-erzielt-11536336.html</link>
+      <guid isPermaLink="false">dbec9a9384e1daa7ec6df0458de0667f89f21e69a26546f4a3a72ff069eb75d2</guid>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
+      <dc:creator></dc:creator>
+    </item>
     <item>
       <title>Undervolting beim Silent-Allrounder: Gratis mehr Leistung für CPU und GPU</title>
       <description><![CDATA[Wir zeigen anhand unseres PC-Bauvorschlags, wie Sie Ihren Prozessor und Ihre Grafikkarte in wenigen Schritten risikoarm effizienter und schneller machen.]]></description>
       <link>https://www.heise.de/ratgeber/Undervolting-beim-Silent-Allrounder-Gratis-mehr-Leistung-fuer-CPU-und-GPU-11542429.html</link>
       <guid isPermaLink="false">ba4c91088a2f627075857931647c5e5b0a041746e7d49f7b75f0ddbae463bd0f</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -26,7 +34,7 @@
       <description><![CDATA[Die ideale DNS-Antwort lenkt Clients zur schnellsten Quelle, Adblocking gibts auf Wunsch dazu. SmartDNS läuft unter Linux, Windows WSL und OpenWrt.]]></description>
       <link>https://www.heise.de/ratgeber/SmartDNS-Schnelleres-Internet-mit-schlauer-Namensaufloesung-11530811.html</link>
       <guid isPermaLink="false">eeed5aab9376374ee8d24057a0071819e8a197af963e08f3d4f414826c1f89a5</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -34,7 +42,7 @@
       <description><![CDATA[Mit Home Assistant lässt sich ein lokales, herstellerunabhängiges Smart Home aufbauen. Wir zeigen Hardware, Einrichtung und die erste Automation.]]></description>
       <link>https://www.heise.de/ratgeber/Home-Assistant-So-gelingt-Ihr-Einstieg-mit-der-Smart-Home-Zentrale-fuer-160-Euro-11524200.html</link>
       <guid isPermaLink="false">1d7e8611a7c7e51932df507bd030f3fefb9f26e67cfc5b44d77f674209b445f0</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -42,7 +50,7 @@
       <description><![CDATA[Unterhaltungen mit KI müssen nicht über den Server eines Fremdanbieters laufen. Diese drei Open-Source-Programme holen den Dialog auf den heimischen PC.]]></description>
       <link>https://www.heise.de/ratgeber/Gespraeche-mit-lokaler-KI-fuehren-So-schaffen-Sie-die-Software-Basis-11534898.html</link>
       <guid isPermaLink="false">3f22435d93a2314bd8d6c75a76b2e88d762d5487303d86ef031359d567dd530f</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -50,7 +58,7 @@
       <description><![CDATA[In diesem Jahr hat lokale KI auf Privathardware einen großen Sprung gemacht. Der Grafikspeicher ist für starke Modelle nicht mehr der größte Hemmschuh.]]></description>
       <link>https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html</link>
       <guid isPermaLink="false">7b342b9d94554f9ed1bb35cbd0b68c79c8b7d1fffcd98221ac469d8ed71b3f0e</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -58,7 +66,7 @@
       <description><![CDATA[Mit Temperaturfühlern und einem ESP32-S3-Controller lernt diese Zirkulationspumpe den Tagesrhythmus, nach etwa zwei Wochen steht ein brauchbares Wochenprofil.]]></description>
       <link>https://www.heise.de/ratgeber/Zirkulationspumpe-smart-steuern-mit-ESP32-S3-11534864.html</link>
       <guid isPermaLink="false">2dd4986248c222e7116d15f4b003adadb280fe1107f1a9a44ea6a4fb42be365e</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -66,7 +74,7 @@
       <description><![CDATA[Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht.]]></description>
       <link>https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html</link>
       <guid isPermaLink="false">4435f5aca58155059d29edd230d059c7c67847339f13ba736b0c544394bad68a</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -74,7 +82,7 @@
       <description><![CDATA[Dieser Wallbox-Tester simuliert ein E-Auto. Ein Stufenschalter prüft die Ladezustände und ein Oszilloskop zeigt, welchen Ladestrom die Wallbox freigibt.]]></description>
       <link>https://www.heise.de/ratgeber/Wallbox-Funktionstester-selber-bauen-11513423.html</link>
       <guid isPermaLink="false">ae2f38875dbff457cc0e854c306f2ff540c509382f18376c3d4048bab4616e86</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -82,7 +90,7 @@
       <description><![CDATA[Das Bindeglied zwischen Stromnetz und E-Auto ist die Wallbox. Was genau in einer Wallbox steckt, haben wir anhand eines defekten go-eChargers herausgefunden.]]></description>
       <link>https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html</link>
       <guid isPermaLink="false">a2985264c2d738052364eeddf17826389b9c510bef56cb414f5fbaa37b26b977</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -90,7 +98,7 @@
       <description><![CDATA[Der EufyMake E1 bringt bislang eher gewerblich genutzte Technik auf den Schreibtisch. Im Test zeigt er hervorragende Druckqualität, aber komplizierte Software.]]></description>
       <link>https://www.heise.de/ratgeber/UV-Druck-fuer-zu-Hause-EufyMake-E1-im-Test-11534299.html</link>
       <guid isPermaLink="false">baa3db2d699cd923cf8a786026071a80c214e0703ef654c98922127e55eaa701</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
     <item>
@@ -98,15 +106,7 @@
       <description><![CDATA[Der in fast allen ESP32 eingebaute 2,4-GHz-Sender und -Empfänger kann für zahlreiche Funktechniken eingesetzt werden – bis hin zum DECT-Monitor für zu Hause.]]></description>
       <link>https://www.heise.de/ratgeber/ESP32-als-Transceiver-fuer-zahlreiche-Funktechniken-einsetzen-11536314.html</link>
       <guid isPermaLink="false">b6d7be1908e318f18c41483b4b518de872f574a6bb34ed5a5e68ae69d1983df6</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
-      <dc:creator></dc:creator>
-    </item>
-    <item>
-      <title>3D-Browser-Tools für Bastler: 3D-Modelle einfach zusammenklicken</title>
-      <description><![CDATA[Wir stellen Browser-Tools vor, mit denen man sich individuelle 3D-Modelle zusammenstellen kann – und das ganz ohne CAD-Kenntnisse.]]></description>
-      <link>https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html</link>
-      <guid isPermaLink="false">acfd9642b59e00f3fea0daf0ad0729ce80615410eba9c8bc9505952e07fa9d4c</guid>
-      <pubDate>Wed, 23 Dec 2026 07:41:03 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 15:35:00 +0000</pubDate>
       <dc:creator></dc:creator>
     </item>
   </channel>
